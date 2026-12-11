@@ -1,0 +1,3 @@
+# Live mode only. --demo, --help and the test suite need nothing beyond
+# the Python 3.10+ standard library.
+boto3>=1.34
